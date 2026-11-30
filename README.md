@@ -1,7 +1,7 @@
 # Lunex Updates
 
-Ce dépôt public contient uniquement les versions installables de Lunex publiées dans **Releases**.
+This public repository contains only the installable versions of Lunex published under **Releases**.
 
-Le code source de Lunex reste dans un dépôt privé séparé.
+The Lunex source code is maintained in a separate private repository.
 
-Les versions sont publiées avec un tag `vX.Y.Z` et un fichier `Lunex-Setup-X.Y.Z.exe`.
+Each release is published with a `vX.Y.Z` tag and a `Lunex-Setup-X.Y.Z.exe` installer.
