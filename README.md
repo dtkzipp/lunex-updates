@@ -21,15 +21,17 @@ These warnings can occur with unsigned applications and do not, on their own, es
 
 Lunex is not currently an open-source project. Its source code is not included in this repository.
 
-If you are interested in accessing the source code, contributing to the project, or discussing a collaboration, contact dtkzipp directly and explain your request. Access is considered on a case-by-case basis and is not guaranteed.
+If you are interested in accessing the source code, contributing to the project, or discussing a collaboration, [open a GitHub issue](https://github.com/dtkzipp/lunex-updates/issues/new) with the title `Source code access request` and briefly explain your request. Access is considered on a case-by-case basis and is not guaranteed.
 
-## Contact
+## Contact and support
 
-- [Discord profile](https://discord.com/users/1071116305303863316) — source code requests, questions and feedback.
-- [Instagram](https://instagram.com/dtkzipp) — alternative direct contact.
-- [GitHub profile](https://github.com/dtkzipp) — developer and other projects.
+Use [GitHub Issues](https://github.com/dtkzipp/lunex-updates/issues) for source code access requests, bug reports, questions, feedback and collaboration proposals. A GitHub account is required to submit an issue.
 
-Please include the Lunex version and a description of the problem when reporting an issue. Do not share passwords, tokens or other sensitive information.
+Issues are public. Keep your request brief and do not post private contact details, passwords, tokens or other sensitive information. If a private discussion is needed, the maintainer can arrange a suitable contact method.
+
+For bug reports, include the Lunex version and a description of the problem.
+
+Developer profile: [dtkzipp](https://github.com/dtkzipp).
 
 ---
 
